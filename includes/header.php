@@ -21,6 +21,7 @@
         <a href="/modules/clientes/index.php"><i class="fas fa-users"></i> Clientes</a>
         <a href="/modules/productos/index.php"><i class="fas fa-box"></i> Productos</a>
         <a href="/modules/pedidos/index.php"><i class="fas fa-shopping-cart"></i> Pedidos</a>
+        <a href="/modules/usuarios/index.php"><i class="fas fa-user-shield"></i> Usuarios</a>
         <a href="/logout.php" style="color: #e74c3c;"><i class="fas fa-sign-out-alt"></i> Salir</a>
     </div>
 </nav>
