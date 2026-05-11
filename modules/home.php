@@ -8,8 +8,13 @@ try {
     $totalClientes = $pdo->query("SELECT COUNT(*) FROM cliente")->fetchColumn();
     $totalProductos = $pdo->query("SELECT COUNT(*) FROM producto_regional")->fetchColumn();
     $totalPedidos = $pdo->query("SELECT COUNT(*) FROM pedido")->fetchColumn();
+    
+    // Sumar el total de ventas
+    $ingresosTotales = $pdo->query("SELECT SUM(total) FROM pedido WHERE estado_pedido = 'completado'")->fetchColumn();
+    $ingresosTotales = $ingresosTotales ? $ingresosTotales : 0;
 } catch (PDOException $e) {
     $totalClientes = $totalProductos = $totalPedidos = 0;
+    $ingresosTotales = 0;
 }
 ?>
 
@@ -38,6 +43,13 @@ try {
         <h3>Pedidos</h3>
         <div class="value"><?php echo $totalPedidos; ?></div>
         <a href="/modules/pedidos/index.php" class="btn-manage">Administrar Pedidos</a>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-money-bill-wave" style="color: #27ae60;"></i>
+        <h3>Ingresos Totales</h3>
+        <div class="value">S/ <?php echo number_format($ingresosTotales, 2); ?></div>
+        <p style="color: #666; font-size: 0.8rem;">Solo pedidos completados</p>
     </div>
 </div>
 

@@ -12,7 +12,10 @@ $msg = isset($_GET['msg']) ? $_GET['msg'] : '';
 
 <div class="header-actions" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
     <h2><i class="fas fa-users"></i> Gestión de Clientes</h2>
-    <a href="crear.php" class="btn-manage" style="background: #2ecc71;"><i class="fas fa-plus"></i> Nuevo Cliente</a>
+    <div style="display: flex; gap: 1rem; align-items: center;">
+        <input type="text" class="table-search" placeholder="Buscar cliente..." style="padding: 0.6rem 1rem; border: 2px solid #ecf0f1; border-radius: 25px; outline: none; width: 250px;">
+        <a href="crear.php" class="btn-manage" style="background: #2ecc71;"><i class="fas fa-plus"></i> Nuevo Cliente</a>
+    </div>
 </div>
 
 <?php if ($msg == 'created'): ?>

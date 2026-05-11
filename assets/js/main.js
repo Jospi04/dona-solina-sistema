@@ -27,7 +27,21 @@ document.addEventListener('DOMContentLoaded', () => {
         inputCantidad.addEventListener('input', calcularTotal);
     }
 
-    // 2. Efecto de desvanecimiento para las alertas
+    // 2. Buscador Universal para Tablas
+    const searchInput = document.querySelector('.table-search');
+    if (searchInput) {
+        searchInput.addEventListener('keyup', function() {
+            const value = this.value.toLowerCase();
+            const rows = document.querySelectorAll('table tbody tr');
+
+            rows.forEach(row => {
+                const text = row.innerText.toLowerCase();
+                row.style.display = text.includes(value) ? '' : 'none';
+            });
+        });
+    }
+
+    // 3. Efecto de desvanecimiento para las alertas
     const alerts = document.querySelectorAll('.alert');
     alerts.forEach(alert => {
         setTimeout(() => {
