@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # Servicio de Base de Datos (MySQL)
+  db:
+    image: mysql:8.0
+    container_name: solina_db_container
+    restart: always
+    environment:
+      MYSQL_DATABASE: solina_db
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_USER: solina_user
+      MYSQL_PASSWORD: solina_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+      - ./database.sql:/docker-entrypoint-initdb.d/database.sql
+
+  # Servicio de Aplicación (PHP + Apache)
+  app:
+    build: .
+    container_name: solina_app_container
+    restart: always
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/var/www/html
+    depends_on:
+      - db
