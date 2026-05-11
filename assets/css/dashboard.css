@@ -1,8 +1,11 @@
 /* ESTILOS DEL DASHBOARD (HOME) */
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 2rem auto;
+.welcome-section {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    margin-bottom: 2.5rem;
+    box-shadow: var(--shadow);
+    border-left: 5px solid var(--primary);
 }
 
 .dashboard-grid {
@@ -18,8 +21,12 @@
     box-shadow: var(--shadow);
     text-align: center;
     transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.05);
 }
 
 .card:hover {
     transform: translateY(-8px);
 }
+
+.card i { font-size: 3rem; margin-bottom: 1.2rem; }
+.card .value { font-size: 3rem; font-weight: 800; color: var(--primary); margin-bottom: 1rem; }

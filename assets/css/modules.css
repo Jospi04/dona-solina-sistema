@@ -1,34 +1,32 @@
 /* ESTILOS PARA CRUD (TABLAS Y FORMULARIOS) */
-.container {
-    width: 90%;
-    max-width: 1200px;
-    margin: 2rem auto;
+.card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
 }
 
-table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
 table thead { background: var(--secondary); color: white; }
 table th, table td { padding: 1rem; text-align: left; }
+table tr { border-bottom: 1px solid #eee; transition: background 0.2s; }
 table tr:hover { background-color: #f8f9fa; }
 
-.btn-manage {
-    background: var(--secondary);
-    color: white !important;
+.table-search {
     padding: 0.6rem 1.2rem;
+    border: 2px solid #ecf0f1;
     border-radius: 25px;
-    text-decoration: none !important;
-    font-weight: 600;
+    outline: none;
+    transition: var(--transition);
 }
 
-.form-group { margin-bottom: 1.2rem; }
+.table-search:focus { border-color: var(--primary); }
+
+.form-group { margin-bottom: 1.2rem; text-align: left; }
+.form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
 .form-group input, .form-group select, .form-group textarea {
     width: 100%;
     padding: 0.8rem;
     border: 2px solid #ecf0f1;
     border-radius: 8px;
-}
-
-.table-search {
-    padding: 0.6rem 1rem;
-    border: 2px solid #ecf0f1;
-    border-radius: 25px;
 }
