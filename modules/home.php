@@ -23,21 +23,21 @@ try {
         <i class="fas fa-users fa-3x" style="color: #3498db; margin-bottom: 1rem;"></i>
         <h3>Clientes</h3>
         <div class="value"><?php echo $totalClientes; ?></div>
-        <a href="/modules/clientes/index.php" class="btn-link">Gestionar Clientes</a>
+        <a href="/modules/clientes/index.php" class="btn-manage">Gestionar Clientes</a>
     </div>
 
     <div class="card">
-        <i class="fas fa-box fa-3x" style="color: #f39c12; margin-bottom: 1rem;"></i>
+        <i class="fas fa-box" style="color: #f39c12;"></i>
         <h3>Productos</h3>
         <div class="value"><?php echo $totalProductos; ?></div>
-        <a href="/modules/productos/index.php" class="btn-link">Ver Catálogo</a>
+        <a href="/modules/productos/index.php" class="btn-manage">Ver Catálogo</a>
     </div>
 
     <div class="card">
-        <i class="fas fa-shopping-cart fa-3x" style="color: #2ecc71; margin-bottom: 1rem;"></i>
+        <i class="fas fa-shopping-cart" style="color: #2ecc71;"></i>
         <h3>Pedidos</h3>
         <div class="value"><?php echo $totalPedidos; ?></div>
-        <a href="/modules/pedidos/index.php" class="btn-link">Administrar Pedidos</a>
+        <a href="/modules/pedidos/index.php" class="btn-manage">Administrar Pedidos</a>
     </div>
 </div>
 
