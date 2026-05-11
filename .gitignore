@@ -1,0 +1,17 @@
+# Docker
+.docker/
+docker-compose.override.yml
+docker-compose.yml.user
+
+# Database
+mysql_data/
+database.sql.bak
+
+# PHP
+vendor/
+.php-cs-fixer.cache
+.phpunit.result.cache
+
+# OS
+.DS_Store
+Thumbs.db
