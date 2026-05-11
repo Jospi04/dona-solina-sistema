@@ -19,7 +19,7 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="login-page">
 
     <div class="login-container">
         <div class="logo">
