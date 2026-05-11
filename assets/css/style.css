@@ -227,5 +227,25 @@ body {
 
 .btn-manage:hover {
     background: var(--primary-dark);
+    transform: scale(1.02);
+}
+
+/* Tablas mejoradas */
+table tr {
+    transition: background 0.2s;
+}
+
+table tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Animaciones de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+    animation: fadeIn 0.5s ease-out;
 }
 
