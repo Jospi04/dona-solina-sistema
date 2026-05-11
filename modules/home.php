@@ -1,6 +1,7 @@
 <?php
 require_once '../config/auth.php';
 require_once '../config/db.php';
+echo '<link rel="stylesheet" href="/assets/css/dashboard.css">';
 include_once '../includes/header.php';
 
 // Consultas rápidas para el dashboard (Conteos)

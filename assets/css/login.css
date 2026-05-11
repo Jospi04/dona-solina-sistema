@@ -1,0 +1,19 @@
+/* ESTILOS EXCLUSIVOS DEL LOGIN */
+.login-page {
+    background: linear-gradient(135deg, var(--secondary) 0%, #1a252f 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: var(--white);
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 0.6s ease-out;
+}

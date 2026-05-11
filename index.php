@@ -15,7 +15,9 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - Doña Solina</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="assets/img/logo.png" type="image/png">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/login.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -23,7 +25,8 @@ $error = isset($_GET['error']) ? $_GET['error'] : '';
 
     <div class="login-container">
         <div class="logo">
-            <h1 style="color: #f39c12; margin-bottom: 10px;">Doña Solina</h1>
+            <img src="assets/img/logo.png" alt="Doña Solina Logo" style="width: 80px; margin-bottom: 10px;">
+            <h1 style="color: #f39c12; margin-bottom: 10px; font-size: 1.8rem;">Doña Solina</h1>
         </div>
         <h2>Bienvenido</h2>
         <p>Ingresa tus credenciales para continuar</p>
